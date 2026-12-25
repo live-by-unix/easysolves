@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning Paths — EasySolves</title>
+<meta name="description" content="Structured learning paths for beginner, intermediate, and advanced cubers with progress tracking.">
+<meta property="og:title" content="Learning Paths — EasySolves">
+<meta property="og:description" content="Structured learning paths for beginner, intermediate, and advanced cubers with progress tracking.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://easysolves.example.com/pages/learning-paths.html">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html"><span class="cube-mark" aria-hidden="true"></span>EasySolves</a>
+    <nav class="main-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../pages/learning-paths.html" class="active" aria-current="page">Learning Paths</a><a href="../pages/courses.html">Courses</a><a href="../pages/terminology.html">Terminology</a><a href="../pages/notation.html">Notation</a><a href="../pages/algorithms.html">Algorithms</a><a href="../pages/timer.html">Timer</a><a href="../pages/practice.html">Practice</a><a href="../pages/puzzles.html">Puzzles</a><a href="../pages/hardware.html">Hardware</a><a href="../pages/competitions.html">Competitions</a><a href="../pages/guides.html">Guides</a><a href="../pages/progress.html">Progress</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn search-btn" id="search-open" aria-label="Search (Ctrl+K)">🔍 <span>Search</span></button>
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">◐</button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile"><a href="../index.html">Home</a><a href="../pages/learning-paths.html">Learning Paths</a><a href="../pages/courses.html">Courses</a><a href="../pages/terminology.html">Terminology</a><a href="../pages/notation.html">Notation</a><a href="../pages/algorithms.html">Algorithms</a><a href="../pages/timer.html">Timer</a><a href="../pages/practice.html">Practice</a><a href="../pages/puzzles.html">Puzzles</a><a href="../pages/hardware.html">Hardware</a><a href="../pages/competitions.html">Competitions</a><a href="../pages/guides.html">Guides</a><a href="../pages/progress.html">Progress</a></nav>
+</header>
+<div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search">
+  <div class="search-panel">
+    <input type="search" id="search-input" placeholder="Search lessons, terms, algorithms, guides…" aria-label="Search" autocomplete="off">
+    <div class="search-results" id="search-results"></div>
+    <div class="search-hint">↑↓ navigate · Enter open · Esc close · Ctrl/⌘+K to open</div>
+  </div>
+</div>
+<div class="toast" role="status" aria-live="polite"></div>
+<main class="page">
+<div class="wrap">
+<div class="page-head">
+  <span class="kicker">Curriculum</span>
+  <h1>Learning Paths</h1>
+  <p class="lede">Follow a guided sequence from your first solve to advanced speedcubing.</p>
+</div>
+<div id="paths-app"></div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../index.html" style="margin-bottom:0.6rem;display:inline-flex"><span class="cube-mark" aria-hidden="true"></span>EasySolves</a>
+        <p class="text-dim" style="font-size:0.88rem;margin-top:0.5rem">A comprehensive, free speedcubing education platform — from your first solve to competitive-level technique.</p>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="../pages/learning-paths.html">Learning Paths</a></li>
+          <li><a href="../pages/courses.html">Courses</a></li>
+          <li><a href="../pages/terminology.html">Terminology</a></li>
+          <li><a href="../pages/guides.html">Guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="../pages/algorithms.html">Algorithm Library</a></li>
+          <li><a href="../pages/notation.html">Notation Trainer</a></li>
+          <li><a href="../pages/timer.html">Timer</a></li>
+          <li><a href="../pages/practice.html">Practice Center</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reference</h4>
+        <ul>
+          <li><a href="../pages/puzzles.html">Other Puzzles</a></li>
+          <li><a href="../pages/hardware.html">Hardware &amp; Equipment</a></li>
+          <li><a href="../pages/competitions.html">Competitions &amp; WCA</a></li>
+          <li><a href="../pages/progress.html">My Progress</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>EasySolves — code <a href="https://github.com/live-by-unix/easysolves">BSD 3-Clause</a>, content <a href="../CONTENT-LICENSE">CC BY 4.0</a></span>
+      <span>Algorithm data via <a href="https://cubology.app" rel="noopener">Cubology</a> · Timer by <a href="https://cstimer.net" rel="noopener">csTimer</a> (GPL-3.0)</span>
+      <span>© <span data-year>2026</span> live-by-unix</span>
+    </div>
+  </div>
+</footer>
+  <script src="../assets/js/util.js" defer></script>
+  <script src="../assets/js/store.js" defer></script>
+  <script src="../assets/js/app.js" defer></script>
+  <script src="../assets/js/data/courses-a.js" defer></script>
+  <script src="../assets/js/data/courses-b.js" defer></script>
+  <script src="../assets/js/data/courses-c.js" defer></script>
+  <script src="../assets/js/data/courses-d.js" defer></script>
+  <script src="../assets/js/data/courses-e.js" defer></script>
+  <script src="../assets/js/data/courses-f.js" defer></script>
+  <script src="../assets/js/data/courses-g.js" defer></script>
+  <script src="../assets/js/data/courses-h.js" defer></script>
+  <script src="../assets/js/data/courses-i.js" defer></script>
+  <script src="../assets/js/data/courses-j.js" defer></script>
+  <script src="../assets/js/data/terminology.js" defer></script>
+  <script src="../assets/js/data/algorithms.js" defer></script>
+  <script src="../assets/js/data/algs-f2l.js" defer></script>
+  <script src="../assets/js/data/algs-oll.js" defer></script>
+  <script src="../assets/js/data/algs-pll.js" defer></script>
+  <script src="../assets/js/data/puzzles.js" defer></script>
+  <script src="../assets/js/data/guides.js" defer></script>
+  <script src="../assets/js/data/paths.js" defer></script>
+<script src="../assets/js/render-misc.js" defer></script>
+</body>
+</html>

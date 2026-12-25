@@ -1,0 +1,7 @@
+# EasySolves — Cloudflare Pages / Netlify compatibility
+# Update SITE_URL in your deployment environment when a real domain exists.
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
