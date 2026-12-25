@@ -81,8 +81,7 @@
       if (isNaN(lessons) || lessons < 0 || lessons > 100) { toast("Weekly lessons must be 0–100"); return; }
       Store.data().goals.dailyMinutes = mins;
       Store.data().goals.weeklyLessons = lessons;
-      // persist via a no-op record
-      Store.recordPractice("__goals__", 0);
+      Store.persist();
       toast("Goals saved");
     });
 

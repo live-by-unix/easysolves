@@ -65,6 +65,7 @@
 
   var api = {
     data: function () { return state; },
+    persist: save,
 
     isLessonDone: function (courseId, lessonId) {
       return !!state.completedLessons[courseId + "/" + lessonId];

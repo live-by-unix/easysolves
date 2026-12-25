@@ -35,12 +35,11 @@
     ];
     var qs = sample(facts, 8).map(function (f) {
       var opts = shuffle([f[1]].concat(sample(decoys.filter(function (d) { return d !== f[1]; }), 3)));
-      return { q: "What does <span class='alg'>" + esc(f[0]) + "</span> mean?", options: opts, answer: opts.indexOf(f[1]) };
+      return { q: "What does <span class='alg'>" + esc(f[0]) + "</span> mean?", html: true, options: opts, answer: opts.indexOf(f[1]) };
     });
     runQuiz(body, qs, "notation-quiz", function () {
       body.innerHTML = '<p class="text-dim">Quiz complete. Try again or move to another exercise.</p><button class="btn small" id="nq-again">Restart</button>';
-      $("#nq-again").addEventListener("click", notationQuiz);
-      notationQuiz(mount);
+      $("#nq-again").addEventListener("click", function () { notationQuiz(mount); });
     });
   }
 

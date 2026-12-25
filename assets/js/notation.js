@@ -20,7 +20,7 @@
     if (!mount) return;
 
     mount.innerHTML =
-      '<div class="course-layout" style="grid-template-columns:1fr">' +
+      '<div class="course-layout" style="grid-template-columns:minmax(0,1fr)">' +
       '<div class="cube-widget"><h3 style="margin-top:0">Interactive cube</h3>' +
       '<div data-cube style="max-width:520px;margin:0 auto"></div>' +
       '<div class="cube-controls">' +
@@ -39,7 +39,7 @@
       '<input type="text" id="nt-alg" placeholder="Type algorithm e.g. R U R\' U\'" style="flex:1;min-width:220px;font-family:var(--font-mono);padding:10px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);color:var(--text)">' +
       '<button class="btn primary" id="nt-go">Execute</button>' +
       '<button class="btn" id="nt-step">Step</button>' +
-      '<button class="btn" id="nt-pause">Pause</button>' +
+      '<button class="btn" id="nt-pause">Clear queue</button>' +
       '</div>' +
       '<div class="alg-note" id="nt-status" style="margin-top:0.6rem"></div></div>' +
 

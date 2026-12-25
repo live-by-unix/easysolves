@@ -75,4 +75,5 @@
   }
 
   window.ES = { $, $$, esc, toast, getParam, copyText, parseAlg, fixBodyLinks };
+  window.toast = toast;
 })();

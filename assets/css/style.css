@@ -274,6 +274,9 @@ small { color: var(--text-dim); }
 /* ---------- Tables ---------- */
 table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 0.95rem; }
 th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+@media (max-width: 640px) {
+  .lesson-content table, .card table { display: block; overflow-x: auto; }
+}
 th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
 tr:hover td { background: var(--surface-2); }
 
@@ -290,7 +293,7 @@ tr:hover td { background: var(--surface-2); }
 
 /* ---------- Home hero ---------- */
 .hero {
-  display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem;
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 3rem;
   align-items: center; padding: 3.5rem 0 3rem;
 }
 .hero h1 { font-size: 2.7rem; line-height: 1.12; }
@@ -298,7 +301,7 @@ tr:hover td { background: var(--surface-2); }
 .hero-cta { display: flex; gap: 12px; margin-top: 1.6rem; flex-wrap: wrap; }
 .hero-cube { display: flex; justify-content: center; }
 @media (max-width: 900px) {
-  .hero { grid-template-columns: 1fr; padding: 2.2rem 0; gap: 1.6rem; }
+  .hero { grid-template-columns: minmax(0, 1fr); padding: 2.2rem 0; gap: 1.6rem; }
   .hero h1 { font-size: 2rem; }
 }
 
@@ -309,7 +312,7 @@ tr:hover td { background: var(--surface-2); }
 .section-head .more { font-size: 0.9rem; font-weight: 600; white-space: nowrap; }
 
 /* ---------- Course / lesson layout ---------- */
-.course-layout { display: grid; grid-template-columns: 260px 1fr; gap: 2rem; align-items: start; }
+.course-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 2rem; align-items: start; }
 .lesson-nav {
   position: sticky; top: calc(var(--header-h) + 16px);
   background: var(--surface); border: 1px solid var(--border);
@@ -342,7 +345,7 @@ tr:hover td { background: var(--surface-2); }
 .lesson-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 1rem; }
 
 @media (max-width: 860px) {
-  .course-layout { grid-template-columns: 1fr; }
+  .course-layout { grid-template-columns: minmax(0, 1fr); }
   .lesson-nav { position: static; max-height: none; }
 }
 

@@ -118,6 +118,15 @@
     animate();
   };
 
+  CubeWidget.prototype._resize = function (stage) {
+    if (!this.renderer) return;
+    var w = stage.clientWidth || 320;
+    var h = stage.clientHeight || w;
+    this.renderer.setSize(w, h, false);
+    this.camera.aspect = w / h;
+    this.camera.updateProjectionMatrix();
+  };
+
   CubeWidget.prototype._buildCubies = function (THREE, parent) {
     var geo = new THREE.BoxGeometry(0.94, 0.94, 0.94);
     var n = this.size;
@@ -305,9 +314,6 @@
       c.quaternion.premultiply(q);
       c.position.applyAxisAngle(a.axisVec, a.to);
       // snap position to integer grid (rounding errors)
-      var p = c.userData;
-      p.x = Math.round(c.position.x * 4) / 4 * (this.size > 3 ? 1 : 1);
-      // keep userData in sync for 3x3
       c.userData.x = Math.round(c.position.x);
       c.userData.y = Math.round(c.position.y);
       c.userData.z = Math.round(c.position.z);
@@ -334,12 +340,12 @@
     }
     var def;
     if (ch === ch.toLowerCase() && "rufdlb".indexOf(ch) !== -1) {
-      // lowercase wide move: r,u,f,d = outer+middle on positive side; l,b mirrored
+      // lowercase wide move: same direction as the uppercase face, on the
+      // two layers adjacent to that face (r/u/f -> positive side, d/l/b -> negative)
       var wf = { r: "R", l: "L", u: "U", d: "D", f: "F", b: "B" }[ch];
       var fd = FACES[wf];
-      var layer = (ch === "r" || ch === "u" || ch === "f" || ch === "d") ? "wide+" : "wide-";
-      var sign = (ch === "l" || ch === "b" || ch === "d") ? -1 : 1;
-      def = { axis: fd.axis, layer: layer, angle: fd.angle * sign * mod, label: token };
+      var layer = (ch === "l" || ch === "b" || ch === "d") ? "wide-" : "wide+";
+      def = { axis: fd.axis, layer: layer, angle: fd.angle * mod, label: token };
     } else if (FACES[face]) {
       var f = FACES[face];
       def = { axis: f.axis, layer: f.coord, angle: f.angle * mod, label: token };
