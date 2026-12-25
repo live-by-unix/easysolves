@@ -105,7 +105,7 @@ The site is fully static — deploy the repository root to any static host.
 2. In Cloudflare dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
 3. Select the repo, framework preset: **None**, build command: *(empty)*, output directory: `/` (root).
 4. Deploy. `_headers` and `_redirects` are already included for Cloudflare Pages.
-5. Add a custom domain in Pages settings when ready, then update `robots.txt` and `sitemap.xml` URLs (currently `easysolves.example.com` placeholders) and canonical links in `tools/gen_pages.py`.
+5. Add a custom domain in Pages settings when ready, then update `robots.txt` and `sitemap.xml` URLs (currently `easysolves.pages.dev` placeholders) and canonical links in `tools/gen_pages.py`.
 
 ### Other hosts
 

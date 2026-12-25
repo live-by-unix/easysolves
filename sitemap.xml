@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://easysolves.example.com/index.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/courses.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/course.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/learning-paths.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/terminology.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/notation.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/algorithms.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/timer.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/practice.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/puzzles.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/hardware.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/competitions.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/guides.html</loc></url>
-  <url><loc>https://easysolves.example.com/pages/progress.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/index.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/courses.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/course.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/learning-paths.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/terminology.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/notation.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/algorithms.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/timer.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/practice.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/puzzles.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/hardware.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/competitions.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/guides.html</loc></url>
+  <url><loc>https://easysolves.pages.dev/pages/progress.html</loc></url>
 </urlset>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://easysolves.example.com/sitemap.xml
+Sitemap: https://easysolves.pages.dev/sitemap.xml

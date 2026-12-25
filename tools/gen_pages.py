@@ -147,7 +147,7 @@ def page(rel_path, title, desc, body, extra_scripts="", extra_head="", current=N
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://easysolves.example.com/{rel_path}">
+<link rel="canonical" href="https://easysolves.pages.dev/{rel_path}">
 <link rel="stylesheet" href="{prefix}assets/css/style.css">
 <link rel="icon" type="image/svg+xml" href="{prefix}favicon.svg">
 {extra_head}
